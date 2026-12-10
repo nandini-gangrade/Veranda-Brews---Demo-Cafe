@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.local
+*.tsbuildinfo
+.taste-skill
+.agents
+.aider-desk
+.codex
+.impeccable
+skills-lock.json

@@ -1,0 +1,216 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-m61716670.jpg",
+   "files": [
+    "photo-m61716670-500.jpg",
+    "photo-m61716670-960.jpg",
+    "photo-m61716670-1280.jpg",
+    "photo-m61716670.jpg"
+   ],
+   "id": "m61716670",
+   "alt": "Two streams of espresso running into a white cup at a dark machine",
+   "by": "Gold Coast Media Lab",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Machine_pouring_coffee_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m61713103.jpg",
+   "files": [
+    "photo-m61713103-500.jpg",
+    "photo-m61713103-960.jpg",
+    "photo-m61713103.jpg"
+   ],
+   "id": "m61713103",
+   "alt": "Filter coffee dripping into a glass server on a scale, kettles behind, warm low light",
+   "by": "Thomas Martinsen",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Drip_brewing_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m61713362.jpg",
+   "files": [
+    "photo-m61713362-500.jpg",
+    "photo-m61713362-960.jpg",
+    "photo-m61713362.jpg"
+   ],
+   "id": "m61713362",
+   "alt": "Milk poured into a latte in a white cup held in one hand, dark background",
+   "by": "Taylor Franz",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Making_a_latte_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m189498721.jpg",
+   "files": [
+    "photo-m189498721-500.jpg",
+    "photo-m189498721-960.jpg",
+    "photo-m189498721.jpg"
+   ],
+   "id": "m189498721",
+   "alt": "A tray of four coffees carried along a wooden bar, the waiter's face out of frame",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Serving_coffee_in_a_cafe_during_the_morning_hours_with_a_waiter_carrying_a_tray_of_drinks_for_customers.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m187311853-1200.webp",
+   "files": [
+    "photo-m187311853-1200.webp"
+   ],
+   "id": "m187311853",
+   "alt": "A barista's hands tamping ground coffee in a portafilter beside an espresso machine",
+   "by": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Barista_prepares_espresso_at_coffee_shop.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m147143963.jpg",
+   "files": [
+    "photo-m147143963-500.jpg",
+    "photo-m147143963-960.jpg",
+    "photo-m147143963.jpg"
+   ],
+   "id": "m147143963",
+   "alt": "Freshly roasted beans pouring from the drum into the cooling tray, steam rising",
+   "by": "Jameswasswa",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fresh_hot_roasted_coffee_beans.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m147143894-1200.webp",
+   "files": [
+    "photo-m147143894-1200.webp"
+   ],
+   "id": "m147143894",
+   "alt": "A steel sample trier with a wooden handle pulled from a coffee roaster's drum, holding pale green beans mid-roast",
+   "by": "Jameswasswa",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Closer_look_at_the_coffee_beans_from_the_coffee_roasting_machine_looking_at_their_progress.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m61714648-500.jpg",
+   "files": [
+    "photo-m61714648-500.jpg"
+   ],
+   "id": "m61714648",
+   "alt": "Espresso poured from a small jug into a white cup on a worn wooden bar",
+   "by": "Nathan Dumlao",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Nathan_Dumlao_2017-05-27_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m61715560.jpg",
+   "files": [
+    "photo-m61715560-500.jpg",
+    "photo-m61715560-960.jpg",
+    "photo-m61715560.jpg"
+   ],
+   "id": "m61715560",
+   "alt": "A black coffee on a slatted terrace table, a blurred street beyond",
+   "by": "Karl Chor",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Karl_chor_2015-03-13_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m37164269-1200.webp",
+   "files": [
+    "photo-m37164269-1200.webp"
+   ],
+   "id": "m37164269",
+   "alt": "Rye dough rising in coiled straw and wicker proving baskets on a weathered plank table against a log wall",
+   "by": "Wald1siedel",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Bread_dough_in_baskets_01.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m33603672-1200.webp",
+   "files": [
+    "photo-m33603672-1200.webp"
+   ],
+   "id": "m33603672",
+   "alt": "Rye loaves seeded with caraway on the stone floor of an open bread oven, iron doors either side",
+   "by": "Johann Jaritz",
+   "licence": "CC BY-SA 3.0 AT",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en/",
+   "page": "https://commons.wikimedia.org/wiki/File:Stabentheiner_Hof_Brotbackstube_Brotbacken_12062014_224.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m11317510-1200.webp",
+   "files": [
+    "photo-m11317510-1200.webp"
+   ],
+   "id": "m11317510",
+   "alt": "A black iron bakery oven door with a long wooden peel resting in the opening and flour dust on the sill, tiled wall around it",
+   "by": "Chmee2",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%8Ci%C5%A1t%C4%9Bn%C3%AD_pece_po_pe%C4%8Den%C3%AD_chleba.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f50763712-960.jpg",
+   "files": [
+    "photo-f50763712-500.jpg",
+    "photo-f50763712-960.jpg"
+   ],
+   "id": "f50763712",
+   "alt": "Photography by David Adam Kess, Croissant in Madrid A croissant is a buttery, flaky, viennoiserie-pastry named for its well-known crescent shape",
+   "by": "David Adam Kess",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Photography_by_David_Adam_Kess,_Croissant_in_Madrid_A_croissant_is_a_buttery,_flaky,_viennoiserie-pastry_named_for_its_well-known_crescent_shape.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-c166-960.jpg",
+   "files": [
+    "photo-c166-500.jpg",
+    "photo-c166-960.jpg"
+   ],
+   "id": "c166",
+   "alt": "Cappuccino dusted with cinnamon in a white cup on a square saucer, croissant and water glass behind, window light",
+   "by": "Katerina Pavlickova",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Breakfast_on_a_table_(Unsplash).jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-m28146075-960.jpg",
+   "files": [
+    "photo-m28146075-500.jpg",
+    "photo-m28146075-960.jpg"
+   ],
+   "id": "m28146075",
+   "alt": "An espresso running into a small glass under the group head",
+   "by": "Sander van der Wel",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:A_good_cappuccino_starts_with_a_perfect_espresso!!_(4441914182).jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

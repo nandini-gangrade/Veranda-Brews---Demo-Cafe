@@ -55,7 +55,7 @@ export const CAFE_CONFIG = {
 export const AGENCY_CONTACT = {
   whatsappNumber: '917247093411',
   displayPhone: '+91 72470 93411',
-  email: 'gangradeenandinii@gmail.com',
+  email: 'nandinii.gangrade@gmail.com',
 };
 
 export const MENU_CATEGORIES: { id: MenuCategoryId; label: string; count: number }[] = [
